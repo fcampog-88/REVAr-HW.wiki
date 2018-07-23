@@ -31,6 +31,7 @@ The ATmega2560 has 256 KB of flash memory for storing code (of which 8 KB is use
 ### Input and Output 
 See the mapping between Arduino pins and Atmega2560 ports:
 ![PIN MAPPING ATMEGA 2560](https://www.arduino.cc/en/uploads/Hacking/PinMap2560big.png)
+
 ![ARDUINO MEGA 2560 PINOUT](https://arduino-info.wikispaces.com/file/view/Mega2-900.jpg/421499040/Mega2-900.jpg)
 
 Each of the 54 digital pins on the Mega can be used as an input or output, using [pinMode()](https://www.arduino.cc/reference/en/language/functions/digital-io/pinmode/),[digitalWrite()](https://www.arduino.cc/reference/en/language/functions/digital-io/digitalwrite/), and [digitalRead()](https://www.arduino.cc/reference/en/language/functions/digital-io/digitalread/) functions. They operate at 5 volts. Each pin can provide or receive 20 mA as recommended operating condition and has an internal pull-up resistor (disconnected by default) of 20-50 k ohm. A maximum of 40mA is the value that must not be exceeded to avoid permanent damage to the microcontroller. In addition, some pins have specialized functions:
